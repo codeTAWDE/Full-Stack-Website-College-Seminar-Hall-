@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% block title %}Seminar Hall Management System{% endblock %} &bull; Agnel Polytechnic</title>
-  
+    <title>{% block title %}Seminar Hall Management System{% endblock %} &bull; Agnel Polytechnic</title>
+
+  <!-- Website Favicon -->
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/agnel-polytechnic-logo.webp') }}">
+
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
   
