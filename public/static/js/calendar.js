@@ -18,12 +18,11 @@ document.addEventListener('DOMContentLoaded', function () {
     headerToolbar: {
       left: 'prev,next today',
       center: 'title',
-      right: 'dayGridMonth,timeGridWeek,listMonth'
+      right: 'dayGridMonth,listMonth'
     },
     buttonText: {
       today: 'Today',
       month: 'Month',
-      week: 'Week',
       list: 'Agenda'
     },
     themeSystem: 'standard',
