@@ -161,21 +161,11 @@
             data-gallery-index="0"
             aria-label="Preview featured seminar hall image">
 
-        <span class="hall-placeholder-art">
-            <svg viewBox="0 0 120 80" aria-hidden="true">
-                <path d="M12 68V25L60 7L108 25V68" />
-                <path d="M23 68V34L60 19L97 34V68" />
-                <path d="M43 68V48H77V68" />
-                <path d="M7 68H113M31 39H89" />
-                <path d="M60 19V68" />
-            </svg>
-        </span>
+       <img class="hall-gallery-photo"
+     src="{{ url_for('static', filename='images/shms_img1.jpeg') }}"
+     alt="Seminar Hall Overview">
 
-        <span class="hall-placeholder-caption">
-            <span class="hall-placeholder-number">01 / FEATURED</span>
-            <span class="hall-placeholder-title">Seminar Hall Overview</span>
-            <span class="hall-placeholder-hint">Photograph coming soon</span>
-        </span>
+        
 
         <span class="hall-gallery-expand" aria-hidden="true">↗</span>
     </button>
@@ -187,17 +177,11 @@
                 class="hall-gallery-item"
                 data-gallery-index="1"
                 aria-label="Preview seminar hall image 2">
-            <span class="hall-placeholder-art">
-                <svg viewBox="0 0 120 80" aria-hidden="true">
-                    <path d="M10 65H110M18 65V25L60 10L102 25V65" />
-                    <path d="M28 65V38H92V65M38 38V65M60 38V65M82 38V65" />
-                    <path d="M7 65H113" />
-                </svg>
+            <img class="hall-gallery-photo"
+     src="{{ url_for('static', filename='images/shms_img2.jpeg') }}"
+     alt="Seating and Interiors">
             </span>
-            <span class="hall-placeholder-caption">
-                <span class="hall-placeholder-number">02</span>
-                <span class="hall-placeholder-title">Seating &amp; Interiors</span>
-            </span>
+           
             <span class="hall-gallery-expand" aria-hidden="true">↗</span>
         </button>
 
@@ -213,10 +197,7 @@
                     <path d="M7 65H113" />
                 </svg>
             </span>
-            <span class="hall-placeholder-caption">
-                <span class="hall-placeholder-number">03</span>
-                <span class="hall-placeholder-title">Stage &amp; Presentation</span>
-            </span>
+            
             <span class="hall-gallery-expand" aria-hidden="true">↗</span>
         </button>
 
@@ -231,10 +212,7 @@
                     <path d="M43 39V65M60 39V65M77 39V65" />
                 </svg>
             </span>
-            <span class="hall-placeholder-caption">
-                <span class="hall-placeholder-number">04</span>
-                <span class="hall-placeholder-title">Facilities &amp; Amenities</span>
-            </span>
+           
             <span class="hall-gallery-expand" aria-hidden="true">↗</span>
         </button>
 
